@@ -2,13 +2,13 @@
 
 > 从团队公认优秀的标杆文档中提炼的写作规范与质量标准，让每篇飞书文档都达到「扫一眼就能懂」的水平。
 
----
+***
 
 ## 🚀 安装指引
 
 将本技能安装到你的 AI 工具后，写飞书文档时 AI 会自动遵循这套规范。
 
----
+***
 
 ### Claude（Cowork 桌面版）
 
@@ -18,7 +18,7 @@ git clone https://github.com/CarlosLiOxO/group4-doc-style-guide ~/.claude/skills
 
 重启 Claude Cowork，技能自动加载。
 
----
+***
 
 ### Claude Code（命令行版）
 
@@ -36,7 +36,7 @@ git clone https://github.com/CarlosLiOxO/group4-doc-style-guide .claude/skills/g
 
 安装后在对话中说"帮我写一篇产品方案飞书文档"即可触发。
 
----
+***
 
 ### opencode
 
@@ -47,7 +47,7 @@ cat group4-doc-style-guide/SKILL.md >> AGENTS.md
 
 将 `SKILL.md` 内容追加到项目根目录的 `AGENTS.md` 后，重启 opencode 即生效。
 
----
+***
 
 ### OpenClaw
 
@@ -57,7 +57,7 @@ git clone https://github.com/CarlosLiOxO/group4-doc-style-guide ~/.claude/skills
 
 OpenClaw 启动时会自动扫描 `~/.claude/skills/` 下所有含 `SKILL.md` 的文件夹并加载。也支持项目级安装（放入 `.claude/skills/` 目录）。
 
----
+***
 
 ## 为什么需要这套规范？
 
@@ -86,12 +86,12 @@ OpenClaw 启动时会自动扫描 `~/.claude/skills/` 下所有含 `SKILL.md` �
 
 ### 1. 选择你的文档类型
 
-| 文档类型 | 适用场景 | 模板文件 |
-|---------|---------|---------|
-| 📋 规划类 | 场景规划、年度规划、方向探索 | [`templates/planning.md`](templates/planning.md) |
-| 📐 方案类 | 产品方案、体验方案、技术方案 | [`templates/proposal.md`](templates/proposal.md) |
-| 📄 PRD类 | 需求文档、功能规格 | [`templates/prd.md`](templates/prd.md) |
-| 📖 教学类 | 布道文档、入门指南、最佳实践 | [`templates/tutorial.md`](templates/tutorial.md) |
+| 文档类型    | 适用场景           | 模板文件                                             |
+| ------- | -------------- | ------------------------------------------------ |
+| 📋 规划类  | 场景规划、年度规划、方向探索 | [`templates/planning.md`](templates/planning.md) |
+| 📐 方案类  | 产品方案、体验方案、技术方案 | [`templates/proposal.md`](templates/proposal.md) |
+| 📄 PRD类 | 需求文档、功能规格      | [`templates/prd.md`](templates/prd.md)           |
+| 📖 教学类  | 布道文档、入门指南、最佳实践 | [`templates/tutorial.md`](templates/tutorial.md) |
 
 ### 2. 阅读通用原则
 
@@ -101,9 +101,9 @@ OpenClaw 启动时会自动扫描 `~/.claude/skills/` 下所有含 `SKILL.md` �
 
 详见 [写作检查清单](#写作检查清单)
 
----
+***
 
-## 10 条核心原则
+## 13 条核心原则
 
 ### 1. 📌 先说结论
 
@@ -172,20 +172,37 @@ PRD 必须包含：变更记录表、相关人员表、相关文档链接表、�
 
 ### 10. 🧩 飞书组件语义化
 
-| 语义 | 组件 | 颜色 |
-|------|------|------|
-| 总结 | `callout` | 📌 gray |
-| 关键信息 | `callout` | 📎 light-blue |
-| 风险/待定 | `callout` | ⚠️ light-orange |
-| 异常/红线 | `callout` | ❌ light-red |
-| 亮点 | `callout` | ⭐ light-green |
-| 用户原声 | `quote-container` | — |
-| 并排对比 | `grid` | 2-3 列 |
-| 结构化数据 | `lark-table` | — |
-| 流程/架构 | `whiteboard` / mermaid | — |
-| 重点文字 | `text color` | 红=风险, 绿=做得好, 蓝=我方优势, 黄底=待确认 |
+| 语义    | 组件                     | 颜色                          |
+| ----- | ---------------------- | --------------------------- |
+| 总结    | `callout`              | 📌 gray                     |
+| 关键信息  | `callout`              | 📎 light-blue               |
+| 风险/待定 | `callout`              | ⚠️ light-orange             |
+| 异常/红线 | `callout`              | ❌ light-red                 |
+| 亮点    | `callout`              | ⭐ light-green               |
+| 用户原声  | `quote-container`      | —                           |
+| 并排对比  | `grid`                 | 2-3 列                       |
+| 结构化数据 | `lark-table`           | —                           |
+| 流程/架构 | `whiteboard` / mermaid | —                           |
+| 重点文字  | `text color`           | 红=风险, 绿=做得好, 蓝=我方优势, 黄底=待确认 |
 
----
+### 11. 📐 体验公式化驱动文档结构
+
+规划类/方案类文档在"业务拆解"章节用一个公式定义好体验（如 `好的体验 = 用户收益⬆️ ÷ 成本⬇️`），配套分解表落地到各模块，之后全文用绿色标注收益维度、橙色标注成本维度，形成全文共同语言。
+
+### 12. 🗺️ 用户旅程 × 机会矩阵
+
+规划类文档的机会分析用二维表格：列 = 用户旅程阶段，行 = 不足/待提升 | 机会点，颜色对应公式维度，⭐️标记核心亮点。矩阵前用 `quote-container` 定义两类的区别：
+
+```
+待提升：用户反馈最多 & 竞品有而我们没有 & 竞品更优
+机会点：行业暂无标杆，有可能成为亮点/卖点
+```
+
+### 13. 🔬 功能深潜用"场景&痛点 → 解决方案"结构
+
+中期/重点功能的详述，每个功能用固定 callout 格式引出（场景&痛点 + 解决方案），之后紧跟效果图，一图一功能。
+
+***
 
 ## 写作检查清单
 
@@ -201,8 +218,10 @@ PRD 必须包含：变更记录表、相关人员表、相关文档链接表、�
 - [ ] 是否有变更记录和相关人员表（PRD类）？
 - [ ] 飞书组件使用是否符合语义规范？
 - [ ] 教学类文档是否"先比喻后技术"？
+- [ ] 规划类文档是否有体验公式 + 用户旅程矩阵？（原则11/12）
+- [ ] 重点功能是否用"场景&痛点 → 解决方案"结构？（原则13）
 
----
+***
 
 ## 目录结构
 
@@ -215,28 +234,100 @@ group4-doc-style-guide/
 │   ├── proposal.md            ← 方案类模板
 │   ├── prd.md                 ← PRD 类模板
 │   └── tutorial.md            ← 教学类模板
-└── examples/                  ← 标杆文档案例分析
-    └── benchmark-analysis.md  ← 4 篇标杆文档的分析报告
+└── examples/                  ← 标杆文档案例（AI 写作前必读）
+    ├── benchmark-analysis.md  ← 5 篇标杆文档的分析报告
+    └── [你的新文档].md         ← 可持续添加
+```
+
+***
+
+## 📥 喂给 AI 新的标杆文档
+
+> 这是本技能的**自我进化机制**：每当团队出现一篇公认写得好的文档，就可以把它的写法分析加进来，AI 下次写文档时会自动参考。
+
+### 工作原理
+
+每次 AI 开始写文档前，会先读取 `examples/` 目录下的所有 `.md` 文件，再结合 `SKILL.md` 里的原则输出内容。所以 `examples/` 里的内容越丰富，AI 的参考质量越高。
+
+---
+
+### 方式一：直接贴飞书链接（推荐，最快）
+
+**只需用自然语言告诉 AI，把飞书链接贴进去就行。** AI 会自动完成：拉取文档 → 分析结构与写法 → 脱敏处理 → 写入 `examples/`。
+
+**触发示例（以下任一说法均可）：**
+
+```
+这是一篇写得很好的规划文档，学习一下：
+https://mi.feishu.cn/docx/Xxx...
+
+把这个链接喂给规范：https://mi.feishu.cn/docx/Xxx...
+
+这篇文档作为标杆加到 example 里：https://mi.feishu.cn/docx/Xxx...
+
+帮我分析这个文档的写法，然后记到规范里：https://mi.feishu.cn/docx/Xxx...
+```
+
+**AI 执行完后会汇报：**
+- 文档编号（如 Doc-F）和类型
+- 学到的 3–5 个写法亮点
+- 如果发现了规范未覆盖的新规律，会单独提示并询问是否更新 `SKILL.md`
+
+---
+
+### 方式二：手动追加到 `benchmark-analysis.md`
+
+适合希望自己掌控分析内容的场景。按以下模板在文件末尾新增 `Doc-X` 章节，并同步更新文件头部的概述表格：
+
+```markdown
+## Doc-X：[规划类 / 方案类 / PRD类 / 教学类]标杆分析
+
+### 文档结构
+
+​```
+[用缩进大纲描述章节层级]
+​```
+
+### 关键写法亮点
+
+**1. [亮点名称]**
+[1-2段描述，说明这个写法好在哪、解决了什么问题]
+
+**2. [亮点名称]**
+[描述]
+
+（建议 3-5 个亮点，聚焦最有复用价值的写法）
 ```
 
 ---
+
+### 方式三：在 `examples/` 下新建独立 `.md` 文件
+
+适合某类文档需要单独整理规范的场景（如竞品分析写法、OKR格式等）。文件命名建议 `[类型]-examples.md`，AI 写作前会自动扫描读取。
+
+---
+
+> **脱敏提示**：无论哪种方式，项目名/功能名/数据指标请用占位符替换，参考已有 Doc-A～E 的写法。飞书链接喂入时 AI 会自动脱敏，手动写入时需自行处理。
+
+***
 
 ## 如何贡献
 
-1. 如果你的文档被团队公认为写得好，可以提交 PR 将其加入 `examples/`
-2. 模板和原则可以随时优化，欢迎提 Issue 讨论
-3. 发现规范中有不合理的地方，直接改 `SKILL.md` 并提 PR
+1. 如果你的文档被团队公认为写得好，按上方"添加新标杆文档"的方式加入 `examples/`
+2. 如果规范里的某条原则需要修改，直接改 `SKILL.md` 
+3. 如果某种文档类型缺少模板，在 `templates/` 下新增对应 `.md`
 
 ## 与 AI 协作使用
 
-本规范同时也是一个 **AI 技能文件**（`SKILL.md`），可以被 Claude、OpenClaw 等 AI 助手直接读取。当你让 AI 帮你写飞书文档时，它会自动遵循这套规范。
+本规范同时也是一个 **AI 技能文件**（`SKILL.md`），可以被 Claude、OpenClaw 等 AI 助手直接读取。AI 在写文档时会先读取 `examples/` 下的标杆分析，再按规范输出。
 
 ```
-你：帮我写一篇儿童场景的产品规划文档
-AI：[读取 SKILL.md] → 按规划类模板输出 → 自动包含 callout 总结、竞品对比表、用户原声引用...
+你：帮我写一篇xxxx的产品规划文档
+AI：[读取 examples/*.md] → [读取 SKILL.md] → 按规划类模板输出
+  → 自动应用体验公式、旅程矩阵、callout 总结等规范...
 ```
 
----
+***
 
 ## License
 
