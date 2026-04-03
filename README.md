@@ -4,6 +4,61 @@
 
 ---
 
+## 🚀 安装指引
+
+将本技能安装到你的 AI 工具后，写飞书文档时 AI 会自动遵循这套规范。
+
+---
+
+### Claude（Cowork 桌面版）
+
+```bash
+git clone https://github.com/CarlosLiOxO/group4-doc-style-guide ~/.claude/skills/group4-doc-style-guide
+```
+
+重启 Claude Cowork，技能自动加载。
+
+---
+
+### Claude Code（命令行版）
+
+**全局安装**（所有项目生效）：
+
+```bash
+git clone https://github.com/CarlosLiOxO/group4-doc-style-guide ~/.claude/skills/group4-doc-style-guide
+```
+
+**项目级安装**（仅当前项目生效）：
+
+```bash
+git clone https://github.com/CarlosLiOxO/group4-doc-style-guide .claude/skills/group4-doc-style-guide
+```
+
+安装后在对话中说"帮我写一篇产品方案飞书文档"即可触发。
+
+---
+
+### opencode
+
+```bash
+git clone https://github.com/CarlosLiOxO/group4-doc-style-guide
+cat group4-doc-style-guide/SKILL.md >> AGENTS.md
+```
+
+将 `SKILL.md` 内容追加到项目根目录的 `AGENTS.md` 后，重启 opencode 即生效。
+
+---
+
+### OpenClaw
+
+```bash
+git clone https://github.com/CarlosLiOxO/group4-doc-style-guide ~/.claude/skills/group4-doc-style-guide
+```
+
+OpenClaw 启动时会自动扫描 `~/.claude/skills/` 下所有含 `SKILL.md` 的文件夹并加载。也支持项目级安装（放入 `.claude/skills/` 目录）。
+
+---
+
 ## 为什么需要这套规范？
 
 团队写文档经常遇到这些问题：
