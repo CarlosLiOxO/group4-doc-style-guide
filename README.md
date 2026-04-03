@@ -207,7 +207,7 @@ PRD 必须包含：变更记录表、相关人员表、相关文档链接表、�
 ## 目录结构
 
 ```
-feishu-doc-style-guide/
+group4-doc-style-guide/
 ├── README.md                  ← 你正在看的文件
 ├── SKILL.md                   ← 完整写作规范（AI 技能格式）
 ├── templates/                 ← 4 种文档模板

@@ -1,5 +1,5 @@
 ---
-name: xiaomi-doc-writing
+name: group4-doc-style-guide
 description: >
   触发条件：当用户要求写产品规划、产品方案、PRD需求文档、教学/布道文档、竞品分析等飞书文档时使用。
   包括：规划类、方案类、PRD类、教学类四种文档模板。
